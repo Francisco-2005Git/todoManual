@@ -4,8 +4,88 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>En proceso</title>
+    <link rel="icon" type="image/png" href="favicon.webp">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="src/css/all.min.css">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+    <style>
+        model-viewer {
+        width: 42%;
+        height: 16%;
+        }
+    </style>
 </head>
 <body>
-    
+    <header>
+        <div class="usr">
+            <img src="assets/images/stg.png" alt="" class="usr-img">
+            <strong>Francisco Juarez</strong>
+        </div>
+        <div class="mod-osc"> 
+            <i class="fa-solid fa-cloud-moon"></i>
+            <span>oscuro</span>
+        </div>
+    </header>    
+    <article class="intro">
+        <h1><strong>Francisco Jesus Juarez Rodriguez</strong></h1>
+        <div class="chips-intro">
+            <span>Ingeniería Informática · Rioverde, S.L.P.</span>
+            <span>Desarrollador web con ligeros conocimientos en python y aplicaciones moviles</span>
+        </div>
+        <p>Bienvenidos a mi portafolio de trabajo soy Francisco un estudiante de Informática que estudia en el 
+            Instituto Tecnológico Superior de Rioverde actualmente me encuentro en el 7mo semestre y aqui podran visualizar
+        los trabajo más importantes que he realizado incluyendo esta propia pagina</p>
+    </article>
+    <h1 class="t3d">Modelo 3D de PC</h1>
+    <model-viewer class="pcgay"
+        src="assets/models/computer.glb"
+        alt="Descripción del modelo 3D"
+        camera-controls
+        auto-rotate
+        ar
+    ></model-viewer>
+    <section id="proyectos" class="projects-section">
+
+        <div class="section-header">
+            <h1 class="section-title">Proyectos seleccionados</h1>
+            <!-- Filtros -->
+            <div class="dificultad">
+                <span onclick="filtrarCat('Todos')">Todos</span>
+                <span onclick="filtrarCat('Web')">Desarrollo Web</span>
+                <span onclick="filtrarCat('Movil')">Móvil</span>
+                <span onclick="filtrarCat('Backend')">Backend & Redes</span>
+            </div>
+        </div>
+
+        <!-- Tarjetas -->
+        <div id="proyectos" class="projects-grid"></div>
+
+        <!-- Plantilla -->
+        <template id="plantilla-proyectos">
+            <article class="tarjeta">
+                <img src="" alt="" class="img">
+                <h3 class="titulo"></h3>
+                <span class="categoria"></span>
+                <p class="desc"></p>
+                <div class="etiquetas">
+                    <span class="chip1"></span>
+                    <span class="chip2"></span>
+                    <span class="chip3"></span>
+                </div>
+            </article>
+        </template>
+
+    </section>
+    <section>
+      <div class="social-flex" aria-label="Contacto y redes">
+        <a href="https://github.com/Francisco-2005Git" rel="noopener noreferrer" class="social-link">
+          <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+        </a>
+        <a href="mailto:franciscoparagithub@gmail.com" class="social-link">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i> Email
+        </a>
+      </div>
+    </section>
 </body>
+<script src="app.js"></script>
 </html>
