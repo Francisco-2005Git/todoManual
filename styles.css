@@ -1,3 +1,21 @@
+#cargando {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #a7a7a7 0%,#a5a7a7 50%,#f9dddd 100%);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: desaparecer 1s ease 1.5s forwards;
+}
+
+@keyframes desaparecer {
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
 body{
     padding: 0;
     margin: 0;
